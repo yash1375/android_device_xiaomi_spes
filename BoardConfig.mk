@@ -226,3 +226,5 @@ SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += device/xiaomi/spes/sepolicy/private
 # TEMP FIX
 BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
 
+# Lunaris Dolby
+include vendor/lunaris/dolby/BoardConfigDolby.mk
