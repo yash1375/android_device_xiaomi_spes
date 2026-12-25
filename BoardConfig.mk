@@ -222,3 +222,7 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 include vendor/xiaomi/spes/BoardConfigVendor.mk
 
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += device/xiaomi/spes/sepolicy/private
+
+# TEMP FIX
+BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
+
